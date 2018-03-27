@@ -1,0 +1,1 @@
+Search in the questions about React first: [https://reactfaq.site](https://reactfaq.site)
